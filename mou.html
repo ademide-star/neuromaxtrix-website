@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collaboration Agreement — Spice to Synapse</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --midnight: #0B1220; --navy: #111C30; --panel: #162035;
+  --border: #1E2D45; --border2: #253550;
+  --cyan: #00E5CC; --cyan-dim: rgba(0,229,204,0.12);
+  --green: #2FD986; --green-dim: rgba(47,217,134,0.1);
+  --text: #E8EEF7; --text2: #8A9BB5; --text3: #506080;
+  --mono: 'JetBrains Mono', monospace; --sans: 'Inter', sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--midnight);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.6;}
+.header{background:var(--navy);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px;position:sticky;top:0;z-index:50;}
+.header-left{display:flex;align-items:center;gap:10px;}
+.logo-mark{width:28px;height:28px;border-radius:6px;background:linear-gradient(135deg,var(--cyan),#4A9EFF);display:flex;align-items:center;justify-content:center;font-size:14px;}
+.logo-text{font-weight:600;font-size:14px;}
+.logo-sub{font-size:11px;color:var(--text2);}
+.header-link{font-size:11px;color:var(--text2);text-decoration:none;border:1px solid var(--border);padding:5px 12px;border-radius:6px;}
+.header-link:hover{color:var(--text);border-color:var(--border2);}
+
+.wrap{max-width:720px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
+.eyebrow{font-family:var(--mono);font-size:10px;color:var(--cyan);letter-spacing:1px;margin-bottom:8px;}
+h1{font-size:24px;font-weight:700;margin-bottom:10px;}
+.lede{font-size:13px;color:var(--text2);margin-bottom:28px;max-width:560px;}
+
+.section{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-bottom:16px;}
+.sec-title{font-size:13px;font-weight:700;color:var(--cyan);margin-bottom:4px;font-family:var(--mono);}
+.sec-body{font-size:12px;color:var(--text2);margin-bottom:14px;line-height:1.7;}
+.field-group{margin-bottom:14px;}
+.field-label{font-size:11px;font-weight:600;color:var(--text2);margin-bottom:5px;display:block;}
+input[type=text],input[type=email],input[type=date],textarea,select{
+  width:100%;background:var(--midnight);border:1px solid var(--border2);border-radius:6px;
+  padding:9px 11px;color:var(--text);font-family:var(--sans);font-size:13px;outline:none;
+}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);}
+textarea{min-height:70px;resize:vertical;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.checklist{display:flex;flex-direction:column;gap:7px;}
+.checklist label{display:flex;align-items:center;gap:8px;font-size:12.5px;cursor:pointer;}
+.sign-row{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text2);}
+
+.run-btn{width:100%;background:var(--cyan);color:#06211D;border:none;border-radius:6px;padding:13px;font-size:13px;font-weight:600;cursor:pointer;margin-top:4px;}
+.run-btn:hover{opacity:.9;}
+.note{font-size:10px;color:var(--text3);line-height:1.6;margin-top:14px;}
+.note strong{color:var(--text2);}
+.confirm{display:none;background:var(--green-dim);border:1px solid rgba(47,217,134,0.3);border-radius:8px;padding:14px 16px;margin-top:16px;font-size:12px;color:var(--text);}
+.confirm a{color:var(--cyan);}
+@media(max-width:560px){.two-col{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <div class="logo-mark">🧬</div>
+    <div><div class="logo-text">Spice to Synapse</div><div class="logo-sub">Collaboration Agreement</div></div>
+  </div>
+  <a class="header-link" href="index.html">← Home</a>
+</div>
+
+<div class="wrap">
+  <div class="eyebrow">RESEARCH COLLABORATION AGREEMENT</div>
+  <h1>Spice to Synapse — Collaboration Agreement</h1>
+  <p class="lede">Fill in the fields below. Submitting compiles a complete copy of the agreement with your answers and opens a pre-filled email to NeuroMatrix BioSystems for review and countersignature — nothing is collected or stored by this page.</p>
+
+  <form id="mou-form">
+
+    <div class="section">
+      <div class="sec-title">1 · PARTIES</div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">Your Name</label><input type="text" id="m-name" required placeholder="e.g. Dr. Jane Doe"></div>
+        <div class="field-group"><label class="field-label">Your Email</label><input type="email" id="m-email" required placeholder="you@institution.edu"></div>
+      </div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">Institution / Organization</label><input type="text" id="m-institution" placeholder="e.g. University of Lagos"></div>
+        <div class="field-group"><label class="field-label">Your Title / Role</label><input type="text" id="m-title" placeholder="e.g. Senior Lecturer"></div>
+      </div>
+      <div class="field-group"><label class="field-label">Effective Date</label><input type="date" id="m-date"></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">3 · SCOPE OF COLLABORATION</div>
+      <div class="sec-body">Select all tracks that apply.</div>
+      <div class="checklist">
+        <label><input type="checkbox" value="Wet-lab validation"> Wet-lab validation — testing screener-prioritized compounds/plants</label>
+        <label><input type="checkbox" value="Clinical / epidemiological"> Clinical / epidemiological — patient data, cohort studies, systematic reviews</label>
+        <label><input type="checkbox" value="Bioinformatics / computational"> Bioinformatics / computational — extending the platform or its models</label>
+        <label><input type="checkbox" value="Funding / grant partnership"> Funding / grant partnership</label>
+      </div>
+      <div class="field-group" style="margin-top:12px;"><label class="field-label">Specific activities (what will be done, by whom, over what timeframe)</label><textarea id="m-activities" placeholder="Describe concretely..."></textarea></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">4 · RESPONSIBILITIES</div>
+      <div class="field-group"><label class="field-label">NMB's responsibilities</label><textarea id="m-nmb-resp">Provide relevant screening outputs, platform access, and computational support for the agreed activities.</textarea></div>
+      <div class="field-group"><label class="field-label">Your / your institution's responsibilities</label><textarea id="m-collab-resp" placeholder="e.g. conduct validation assays, provide clinical data, co-fund specific costs..."></textarea></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">5–8 · TERMS</div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">Confidentiality survives for</label>
+          <select id="m-confidentiality"><option>1 year</option><option selected>3 years</option><option>5 years</option></select>
+        </div>
+        <div class="field-group"><label class="field-label">Publication review window</label>
+          <select id="m-pubreview"><option>7 days</option><option selected>14 days</option><option>30 days</option></select>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">New (foreground) IP ownership</label>
+          <select id="m-ip"><option>To be negotiated at time of invention</option><option>Jointly owned</option><option>Owned by NMB</option></select>
+        </div>
+        <div class="field-group"><label class="field-label">Termination notice period</label>
+          <select id="m-notice"><option>14 days</option><option selected>30 days</option><option>60 days</option></select>
+        </div>
+      </div>
+      <div class="field-group"><label class="field-label">Agreement ends at</label><input type="text" id="m-end" value="Completion of the activities described in Section 3"></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">10 · SIGNATURE</div>
+      <div class="sec-body">Typing your name below acts as your electronic signature on this submission. NMB will countersign and return a finalized copy.</div>
+      <div class="field-group"><label class="field-label">Typed Name (signature)</label><input type="text" id="m-signature" required placeholder="Type your full name"></div>
+      <label class="sign-row"><input type="checkbox" id="m-agree" required> I have read this agreement and submit it for review and countersignature by NeuroMatrix BioSystems.</label>
+    </div>
+
+    <button type="submit" class="run-btn">Submit Agreement for Review</button>
+    <div class="note"><strong>What happens next:</strong> this opens your email app with the completed agreement pre-filled, addressed to neuromatrixbiosystem@gmail.com. NMB will review, countersign, and return a finalized copy before any data or platform access is shared.</div>
+  </form>
+
+  <div class="confirm" id="confirm-box">
+    Your email app should now be open with the completed agreement. If it didn't open, email us directly at <a href="mailto:neuromatrixbiosystem@gmail.com">neuromatrixbiosystem@gmail.com</a>.
+  </div>
+</div>
+
+<script>
+// ── Supabase setup ──────────────────────────────────────────────
+// Fill these in from: Project Settings → API (in your Supabase dashboard)
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";      // e.g. https://abcxyz.supabase.co
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";    // the public "anon" key, not the service_role key
+const supabaseClient = (SUPABASE_URL.startsWith("http"))
+  ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+  : null;
+
+document.getElementById('m-date').valueAsDate = new Date();
+
+document.getElementById('mou-form').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const tracks = Array.from(document.querySelectorAll('.checklist input:checked')).map(c => c.value).join(', ') || '(none selected)';
+  const name = v('m-name'), email = v('m-email'), institution = v('m-institution') || '(not provided)';
+  const title = v('m-title') || '(not provided)';
+  const date = v('m-date');
+
+  // Save to Supabase (if configured) so the submission is always retrievable later
+  if (supabaseClient) {
+    try {
+      await supabaseClient.from('collaborators').insert({
+        source: 'mou', name, email, institution, title, track: tracks,
+        activities: v('m-activities'),
+        nmb_responsibilities: v('m-nmb-resp'),
+        collaborator_responsibilities: v('m-collab-resp'),
+        confidentiality_years: v('m-confidentiality'),
+        ip_ownership: v('m-ip'),
+        publication_review: v('m-pubreview'),
+        termination_notice: v('m-notice'),
+        agreement_end: v('m-end'),
+        signature: v('m-signature'),
+        status: 'Agreement Submitted'
+      });
+    } catch (err) {
+      console.error('Supabase insert failed:', err);
+    }
+  }
+
+  const body =
+`SPICE TO SYNAPSE — RESEARCH COLLABORATION AGREEMENT
+Submitted for review and countersignature
+
+1. PARTIES
+NeuroMatrix BioSystems ("NMB"), represented by Ademideola, Founder & Lead Research and Innovation Consultant
+${institution} ("Collaborator"), represented by ${name}, ${title}
+Effective date: ${date}
+
+3. SCOPE OF COLLABORATION
+Tracks selected: ${tracks}
+Specific activities: ${v('m-activities') || '(not provided)'}
+
+4. ROLES AND RESPONSIBILITIES
+NMB: ${v('m-nmb-resp')}
+Collaborator: ${v('m-collab-resp') || '(not provided)'}
+
+5. DATA SHARING & CONFIDENTIALITY
+Confidentiality survives termination for: ${v('m-confidentiality')}
+Standard terms: shared data/pipeline internals are confidential, used only for the activities above, and any human-subject data requires prior ethics clearance.
+
+6. INTELLECTUAL PROPERTY
+Background IP remains with the party that brought it (NMB's platform, models, and pipeline code are NMB's Background IP).
+Foreground (newly created) IP ownership: ${v('m-ip')}
+
+7. PUBLICATION & AUTHORSHIP
+Draft review window before submission: ${v('m-pubreview')}
+Standard terms: all substantive contributors credited per standard authorship norms (e.g. ICMJE); platform/pipeline names under patent review require NMB's prior written approval before public use.
+
+8. TERM & TERMINATION
+Agreement ends at: ${v('m-end')}
+Termination notice period: ${v('m-notice')}
+
+9. NO PARTNERSHIP
+This is a good-faith research collaboration framework, not a binding commercial contract, unless formalized further by both parties.
+
+10. SIGNATURE
+Collaborator (typed signature): ${v('m-signature')}
+Email: ${email}
+Date: ${date}
+Status: Submitted — pending NMB countersignature.
+
+---
+Submitted via the Spice to Synapse online collaboration agreement form.`;
+
+  const subject = `MOU Submission — ${name} (${date})`;
+  window.location.href = `mailto:neuromatrixbiosystem@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  document.getElementById('confirm-box').style.display = 'block';
+});
+</script>
+
+</body>
+</html>

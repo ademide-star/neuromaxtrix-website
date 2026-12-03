@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Spice to Synapse</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<style>
+:root{--midnight:#0B1220;--navy:#111C30;--panel:#162035;--border:#1E2D45;--border2:#253550;
+--cyan:#00E5CC;--cyan-dim:rgba(0,229,204,0.12);--green:#2FD986;--amber:#F5A623;
+--text:#E8EEF7;--text2:#8A9BB5;--text3:#506080;--mono:'JetBrains Mono',monospace;--sans:'Inter',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--midnight);color:var(--text);font-family:var(--sans);font-size:13px;line-height:1.6;}
+.header{background:var(--navy);border-bottom:1px solid var(--border);padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:52px;}
+.header b{font-size:14px;}
+#logout-btn{font-size:11px;color:var(--text2);background:none;border:1px solid var(--border);padding:5px 12px;border-radius:6px;cursor:pointer;display:none;}
+
+#login-view{max-width:320px;margin:4rem auto;padding:0 1.5rem;}
+#login-view input{width:100%;background:var(--panel);border:1px solid var(--border2);border-radius:6px;padding:10px 12px;color:var(--text);margin-bottom:10px;font-size:13px;}
+#login-view button{width:100%;background:var(--cyan);color:#06211D;border:none;border-radius:6px;padding:11px;font-weight:600;cursor:pointer;}
+#login-error{color:#FF5E7D;font-size:11px;margin-top:8px;display:none;}
+
+#dash-view{display:none;max-width:1000px;margin:0 auto;padding:1.5rem;}
+.row-card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:10px;}
+.row-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;}
+.row-name{font-weight:600;font-size:13.5px;}
+.row-meta{font-size:11px;color:var(--text3);margin-top:2px;}
+.badge{font-family:var(--mono);font-size:9px;padding:2px 7px;border-radius:4px;background:var(--cyan-dim);color:var(--cyan);}
+.badge.mou{background:rgba(245,166,35,0.12);color:var(--amber);}
+select.status-sel{background:var(--midnight);border:1px solid var(--border2);color:var(--text);font-size:11px;padding:4px 8px;border-radius:5px;}
+.draft-btn{font-size:11px;background:transparent;border:1px solid var(--border2);color:var(--text2);padding:5px 10px;border-radius:6px;cursor:pointer;}
+.draft-btn:hover{color:var(--cyan);border-color:var(--cyan);}
+.notes-line{font-size:11.5px;color:var(--text2);margin-top:8px;}
+
+.draft-box{display:none;margin-top:10px;background:var(--midnight);border:1px solid var(--border2);border-radius:8px;padding:12px;}
+.draft-box textarea{width:100%;min-height:200px;background:transparent;border:none;color:var(--text);font-family:var(--mono);font-size:11.5px;resize:vertical;outline:none;}
+.draft-actions{display:flex;gap:8px;margin-top:8px;}
+.draft-actions button{font-size:11px;background:var(--panel);border:1px solid var(--border2);color:var(--text2);padding:6px 12px;border-radius:6px;cursor:pointer;}
+.draft-actions a.mailto-btn{font-size:11px;background:var(--cyan-dim);border:1px solid rgba(0,229,204,0.3);color:var(--cyan);padding:6px 12px;border-radius:6px;text-decoration:none;}
+
+.empty{color:var(--text3);text-align:center;padding:3rem 0;font-size:12px;}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <b>Spice to Synapse — Admin</b>
+  <button id="logout-btn" onclick="logout()">Log out</button>
+</div>
+
+<div id="login-view">
+  <p style="font-size:12px;color:var(--text2);margin-bottom:14px;">Admin login</p>
+  <input type="email" id="login-email" placeholder="Email">
+  <input type="password" id="login-pass" placeholder="Password">
+  <button onclick="login()">Sign In</button>
+  <div id="login-error">Invalid email or password.</div>
+</div>
+
+<div id="dash-view">
+  <div style="display:flex;gap:8px;margin-bottom:16px;">
+    <button class="draft-btn" id="tab-collab" onclick="switchView('collab')">Collaborators</button>
+    <button class="draft-btn" id="tab-results" onclick="switchView('results')">Results Submissions</button>
+  </div>
+  <div id="rows"></div>
+  <div id="results-rows" style="display:none;"></div>
+</div>
+
+<script>
+// Fill these in — same project as collaborate.html / mou.html
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+async function login(){
+  const email = document.getElementById('login-email').value.trim();
+  const password = document.getElementById('login-pass').value;
+  const { error } = await sb.auth.signInWithPassword({ email, password });
+  if (error) { document.getElementById('login-error').style.display = 'block'; return; }
+  showDash();
+}
+async function logout(){ await sb.auth.signOut(); location.reload(); }
+
+async function showDash(){
+  document.getElementById('login-view').style.display = 'none';
+  document.getElementById('dash-view').style.display = 'block';
+  document.getElementById('logout-btn').style.display = 'inline-block';
+  await loadRows();
+}
+
+function switchView(which){
+  document.getElementById('rows').style.display = which === 'collab' ? 'block' : 'none';
+  document.getElementById('results-rows').style.display = which === 'results' ? 'block' : 'none';
+  if (which === 'results') loadResults();
+}
+
+async function loadResults(){
+  const { data, error } = await sb.from('result_submissions').select('*').order('submitted_at', { ascending: false });
+  const wrap = document.getElementById('results-rows');
+  if (error) { wrap.innerHTML = `<div class="empty">Error loading: ${error.message}</div>`; return; }
+  if (!data || !data.length) { wrap.innerHTML = `<div class="empty">No results submitted yet.</div>`; return; }
+
+  wrap.innerHTML = data.map(row => `
+    <div class="row-card">
+      <div class="row-top">
+        <div>
+          <div class="row-name">${esc(row.plant_compound)} <span class="badge">${esc(row.result_type||'—')}</span></div>
+          <div class="row-meta">${esc(row.collaborator_name)} · ${esc(row.email)} · ${esc(row.institution||'—')} · ${new Date(row.submitted_at).toLocaleDateString()}</div>
+        </div>
+        <select class="status-sel" onchange="updateResultStatus('${row.id}', this.value)">
+          ${['Submitted','Reviewed','Incorporated'].map(s => `<option ${row.status===s?'selected':''}>${s}</option>`).join('')}
+        </select>
+      </div>
+      <div class="notes-line"><strong>Result:</strong> ${esc(row.measured_value||'—')} ${row.sample_size ? '(' + esc(row.sample_size) + ')' : ''}</div>
+      ${row.assay_type ? `<div class="notes-line"><strong>Assay/Study:</strong> ${esc(row.assay_type)}</div>` : ''}
+      ${row.method ? `<div class="notes-line"><strong>Method:</strong> ${esc(row.method)}</div>` : ''}
+      <div class="notes-line"><strong>Vs. prediction:</strong> ${esc(row.comparison_to_prediction||'—')} ${row.comparison_notes ? '— ' + esc(row.comparison_notes) : ''}</div>
+      ${row.summary ? `<div class="notes-line"><strong>Summary:</strong> ${esc(row.summary)}</div>` : ''}
+      ${row.file_path ? `<div style="margin-top:8px;"><button class="draft-btn" onclick="downloadFile('${row.file_path}')">Download attached file</button></div>` : ''}
+    </div>
+  `).join('');
+}
+
+async function updateResultStatus(id, status){
+  await sb.from('result_submissions').update({ status }).eq('id', id);
+}
+
+async function downloadFile(path){
+  const { data, error } = await sb.storage.from('result-files').createSignedUrl(path, 3600);
+  if (error) { alert('Could not generate download link: ' + error.message); return; }
+  window.open(data.signedUrl, '_blank');
+}
+
+async function loadRows(){
+  const { data, error } = await sb.from('collaborators').select('*').order('submitted_at', { ascending: false });
+  const wrap = document.getElementById('rows');
+  if (error) { wrap.innerHTML = `<div class="empty">Error loading: ${error.message}</div>`; return; }
+  if (!data || !data.length) { wrap.innerHTML = `<div class="empty">No submissions yet.</div>`; return; }
+
+  wrap.innerHTML = data.map(row => `
+    <div class="row-card" id="card-${row.id}">
+      <div class="row-top">
+        <div>
+          <div class="row-name">${esc(row.name)} <span class="badge ${row.source==='mou'?'mou':''}">${row.source==='mou' ? 'MOU' : 'INTAKE'}</span></div>
+          <div class="row-meta">${esc(row.email)} · ${esc(row.institution||'—')} · ${esc(row.track||'—')} · ${new Date(row.submitted_at).toLocaleDateString()}</div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <select class="status-sel" onchange="updateStatus('${row.id}', this.value)">
+            ${['New','Contacted','Replied','Agreement Sent','Active','Inactive'].map(s =>
+              `<option ${row.status===s?'selected':''}>${s}</option>`).join('')}
+          </select>
+          <button class="draft-btn" onclick="toggleDraft('${row.id}')">Draft Reply</button>
+        </div>
+      </div>
+      ${row.notes ? `<div class="notes-line"><strong>Notes:</strong> ${esc(row.notes)}</div>` : ''}
+      <div class="draft-box" id="draft-${row.id}">
+        <textarea id="draft-text-${row.id}" readonly></textarea>
+        <div class="draft-actions">
+          <button onclick="copyDraft('${row.id}')">Copy</button>
+          <a class="mailto-btn" href="#" id="mailto-${row.id}">Open as Email →</a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function esc(s){ return (s||'').toString().replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+async function updateStatus(id, status){
+  await sb.from('collaborators').update({ status }).eq('id', id);
+}
+
+function toggleDraft(id){
+  const box = document.getElementById(`draft-${id}`);
+  if (box.style.display === 'block') { box.style.display = 'none'; return; }
+  sb.from('collaborators').select('*').eq('id', id).single().then(({ data: row }) => {
+    const { subject, body } = draftFor(row);
+    document.getElementById(`draft-text-${id}`).value = `Subject: ${subject}\n\n${body}`;
+    document.getElementById(`mailto-${id}`).href =
+      `mailto:${row.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    box.style.display = 'block';
+  });
+}
+
+function copyDraft(id){
+  const ta = document.getElementById(`draft-text-${id}`);
+  ta.select(); document.execCommand('copy');
+}
+
+// ── Template drafting (mirrors the track templates) ──
+function draftFor(row){
+  const name = row.name || 'there';
+  const notes = (row.notes || row.activities || '').trim() || '(none provided)';
+  if (row.source === 'mou') {
+    return {
+      subject: `Spice to Synapse — Collaboration Agreement received`,
+      body: `Hi ${name},\n\nWe've received your submitted collaboration agreement. We'll review and countersign, then send back a finalized copy before any data or platform access is shared.\n\nBest,\nAdemideola\nNeuroMatrix BioSystems`
+    };
+  }
+  const templates = {
+    "Wet-lab validation": `Hi ${name},
+
+Thanks for your interest in validating compounds from the Spice to Synapse screener.
+
+A few of our current top-scoring candidates:
+- Garcinia kola (kolaviron) — strong NF-κB/NRF2 signal
+- Enantia chlorantha (berberine-type) — strong AChE/GSK3B signal
+- Ocimum gratissimum (scent leaf) — eugenol-rich, AChE/COX-2/NF-κB
+
+A few questions:
+1. What assay or model does your lab typically run?
+2. Do you have access to any of the plants above?
+3. What timeline and sample size would be realistic?
+
+Your notes: ${notes}
+
+Once we agree on a compound and assay, I'll send the collaboration agreement.
+
+Best,
+Ademideola
+NeuroMatrix BioSystems`,
+    "Clinical / epidemiological": `Hi ${name},
+
+Thanks for reaching out. We have two PROSPERO-compliant systematic review protocols underway on nutraceutical/herbal interventions in stroke patients.
+
+A couple of questions:
+1. Do you have access to a patient cohort or dataset?
+2. What ethical approvals are in place for any data you'd contribute?
+3. Is there a specific plant or population you're most interested in?
+
+Your notes: ${notes}
+
+Best,
+Ademideola
+NeuroMatrix BioSystems`,
+    "Bioinformatics / computational": `Hi ${name},
+
+Great to hear you're interested in the computational side. A few specific extensions we need help on:
+- Adding new molecular targets beyond the current 8
+- Replacing class-based estimates with real docking runs
+- Extending the Virtual Preclinical Cohort's model
+
+Your notes: ${notes}
+
+Note: the underlying pipeline is on a patent track, so deeper access goes through a collaboration agreement first.
+
+Best,
+Ademideola
+NeuroMatrix BioSystems`,
+    "Funding / grant partnership": `Hi ${name},
+
+Thanks for your interest in supporting this work. We're expanding the platform to a 40+ plant panel with a clear translational pathway, and have review protocols underway strengthening the clinical case.
+
+1. What funding instrument are you working with?
+2. Is there a particular call or deadline in mind?
+3. Would you want to co-apply, or evaluate as a potential grantee?
+
+Your notes: ${notes}
+
+Best,
+Ademideola
+NeuroMatrix BioSystems`
+  };
+  return {
+    subject: `Spice to Synapse — ${row.track || 'thanks for your interest'}`,
+    body: templates[row.track] || `Hi ${name},\n\nThanks for your interest in Spice to Synapse — we'll follow up shortly.\n\nYour notes: ${notes}\n\nBest,\nAdemideola\nNeuroMatrix BioSystems`
+  };
+}
+
+// Resume session if already logged in
+sb.auth.getSession().then(({ data }) => { if (data.session) showDash(); });
+</script>
+
+</body>
+</html>

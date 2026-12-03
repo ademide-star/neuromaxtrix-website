@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Results — Spice to Synapse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<style>
+:root{--midnight:#0B1220;--navy:#111C30;--panel:#162035;--border:#1E2D45;--border2:#253550;
+--cyan:#00E5CC;--cyan-dim:rgba(0,229,204,0.12);--green:#2FD986;--green-dim:rgba(47,217,134,0.1);
+--text:#E8EEF7;--text2:#8A9BB5;--text3:#506080;--mono:'JetBrains Mono',monospace;--sans:'Inter',sans-serif;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--midnight);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.6;}
+.header{background:var(--navy);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:56px;}
+.header-left{display:flex;align-items:center;gap:10px;}
+.logo-mark{width:28px;height:28px;border-radius:6px;background:linear-gradient(135deg,var(--cyan),#4A9EFF);display:flex;align-items:center;justify-content:center;font-size:14px;}
+.logo-text{font-weight:600;font-size:14px;}
+.logo-sub{font-size:11px;color:var(--text2);}
+.header-link{font-size:11px;color:var(--text2);text-decoration:none;border:1px solid var(--border);padding:5px 12px;border-radius:6px;}
+
+.wrap{max-width:680px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
+.eyebrow{font-family:var(--mono);font-size:10px;color:var(--cyan);letter-spacing:1px;margin-bottom:8px;}
+h1{font-size:24px;font-weight:700;margin-bottom:10px;}
+.lede{font-size:13px;color:var(--text2);margin-bottom:28px;max-width:560px;}
+
+.section{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-bottom:16px;}
+.sec-title{font-size:13px;font-weight:700;color:var(--cyan);margin-bottom:12px;font-family:var(--mono);}
+.field-group{margin-bottom:14px;}
+.field-label{font-size:11px;font-weight:600;color:var(--text2);margin-bottom:5px;display:block;}
+input[type=text],input[type=email],input[type=file],textarea,select{
+  width:100%;background:var(--midnight);border:1px solid var(--border2);border-radius:6px;
+  padding:9px 11px;color:var(--text);font-family:var(--sans);font-size:13px;outline:none;
+}
+input:focus,textarea:focus,select:focus{border-color:var(--cyan);}
+textarea{min-height:70px;resize:vertical;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+@media(max-width:560px){.two-col{grid-template-columns:1fr;}}
+
+.run-btn{width:100%;background:var(--cyan);color:#06211D;border:none;border-radius:6px;padding:13px;font-size:13px;font-weight:600;cursor:pointer;}
+.run-btn:disabled{opacity:.5;cursor:not-allowed;}
+.note{font-size:10px;color:var(--text3);line-height:1.6;margin-top:14px;}
+.confirm{display:none;background:var(--green-dim);border:1px solid rgba(47,217,134,0.3);border-radius:8px;padding:14px 16px;margin-top:16px;font-size:12px;color:var(--text);}
+.err{display:none;background:rgba(255,94,125,0.1);border:1px solid rgba(255,94,125,0.3);border-radius:8px;padding:12px 14px;margin-top:12px;font-size:12px;color:#FF5E7D;}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-left">
+    <div class="logo-mark">🧬</div>
+    <div><div class="logo-text">Spice to Synapse</div><div class="logo-sub">Submit Results</div></div>
+  </div>
+  <a class="header-link" href="index.html">← Home</a>
+</div>
+
+<div class="wrap">
+  <div class="eyebrow">FOR ACTIVE COLLABORATORS</div>
+  <h1>Submit your findings</h1>
+  <p class="lede">For collaborators with a signed agreement, submitting your results here. Structured fields help us incorporate your data into the platform accurately — attach your full report or raw data as a file if you have one.</p>
+
+  <form id="results-form">
+
+    <div class="section">
+      <div class="sec-title">YOUR DETAILS</div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">Your Name</label><input type="text" id="r-name" required></div>
+        <div class="field-group"><label class="field-label">Your Email</label><input type="email" id="r-email" required></div>
+      </div>
+      <div class="field-group"><label class="field-label">Institution</label><input type="text" id="r-institution"></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">WHAT WAS TESTED</div>
+      <div class="field-group"><label class="field-label">Plant / Compound Name</label><input type="text" id="r-plant" required placeholder="e.g. Garcinia kola / Kolaviron"></div>
+      <div class="field-group"><label class="field-label">Type of Result</label>
+        <select id="r-type">
+          <option>Wet-lab assay</option>
+          <option>Clinical / epidemiological data</option>
+          <option>Computational / bioinformatics finding</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="two-col">
+        <div class="field-group"><label class="field-label">Assay / Study Type</label><input type="text" id="r-assay" placeholder="e.g. AChE inhibition assay, cohort study"></div>
+        <div class="field-group"><label class="field-label">Sample Size (n)</label><input type="text" id="r-n" placeholder="e.g. n=24"></div>
+      </div>
+      <div class="field-group"><label class="field-label">Measured Result</label><input type="text" id="r-value" placeholder="e.g. IC50 = 12.3 µM, p&lt;0.05"></div>
+      <div class="field-group"><label class="field-label">Method / Protocol (brief)</label><textarea id="r-method" placeholder="How was this measured?"></textarea></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">HOW IT COMPARES TO THE SCREENER'S PREDICTION</div>
+      <div class="field-group"><label class="field-label">Result vs. prediction</label>
+        <select id="r-comparison">
+          <option>Confirms prediction</option>
+          <option>Partially confirms</option>
+          <option>Contradicts prediction</option>
+          <option>Not directly comparable</option>
+        </select>
+      </div>
+      <div class="field-group"><label class="field-label">Notes on the comparison</label><textarea id="r-comparison-notes"></textarea></div>
+      <div class="field-group"><label class="field-label">Summary / Conclusion</label><textarea id="r-summary" placeholder="Plain-language summary of what you found"></textarea></div>
+    </div>
+
+    <div class="section">
+      <div class="sec-title">ATTACH FILE (OPTIONAL)</div>
+      <div class="field-group"><label class="field-label">Full report, raw data, or figures (PDF, Excel, image — max 20MB)</label><input type="file" id="r-file"></div>
+    </div>
+
+    <button type="submit" class="run-btn" id="submit-btn">Submit Results</button>
+    <div class="note"><strong>What happens next:</strong> your submission (and file, if attached) is saved and reviewed before being incorporated into the platform's database. We'll follow up if anything needs clarifying.</div>
+    <div class="err" id="err-box"></div>
+  </form>
+
+  <div class="confirm" id="confirm-box">Thanks — your results have been submitted for review.</div>
+</div>
+
+<script>
+// Fill these in — same project as your other pages
+const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
+const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+document.getElementById('results-form').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const btn = document.getElementById('submit-btn');
+  const errBox = document.getElementById('err-box');
+  errBox.style.display = 'none';
+  btn.disabled = true; btn.textContent = 'Submitting...';
+
+  const v = id => document.getElementById(id).value.trim();
+  const fileInput = document.getElementById('r-file');
+  let filePath = null;
+
+  try {
+    if (fileInput.files.length > 0) {
+      const file = fileInput.files[0];
+      filePath = `${Date.now()}_${file.name.replace(/[^a-zA-Z0-9._-]/g, '_')}`;
+      const { error: uploadErr } = await sb.storage.from('result-files').upload(filePath, file);
+      if (uploadErr) throw uploadErr;
+    }
+
+    const { error: insertErr } = await sb.from('result_submissions').insert({
+      collaborator_name: v('r-name'),
+      email: v('r-email'),
+      institution: v('r-institution'),
+      plant_compound: v('r-plant'),
+      result_type: v('r-type'),
+      assay_type: v('r-assay'),
+      sample_size: v('r-n'),
+      measured_value: v('r-value'),
+      method: v('r-method'),
+      comparison_to_prediction: v('r-comparison'),
+      comparison_notes: v('r-comparison-notes'),
+      summary: v('r-summary'),
+      file_path: filePath
+    });
+    if (insertErr) throw insertErr;
+
+    document.getElementById('results-form').style.display = 'none';
+    document.getElementById('confirm-box').style.display = 'block';
+  } catch (err) {
+    errBox.textContent = 'Something went wrong: ' + err.message;
+    errBox.style.display = 'block';
+    btn.disabled = false; btn.textContent = 'Submit Results';
+  }
+});
+</script>
+
+</body>
+</html>
