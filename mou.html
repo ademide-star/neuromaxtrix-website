@@ -56,6 +56,7 @@ textarea{min-height:70px;resize:vertical;}
 .confirm a{color:var(--cyan);}
 @media(max-width:560px){.two-col{grid-template-columns:1fr;}}
 </style>
+<link rel="stylesheet" href="s2s-fx.css">
 </head>
 <body>
 
@@ -64,13 +65,13 @@ textarea{min-height:70px;resize:vertical;}
     <div class="logo-mark">🧬</div>
     <div><div class="logo-text">Spice to Synapse</div><div class="logo-sub">Collaboration Agreement</div></div>
   </div>
-  <a class="header-link" href="index.html">← Home</a>
+  <a class="header-link" href="spice-to-synapse.html">← Home</a>
 </div>
 
 <div class="wrap">
   <div class="eyebrow">RESEARCH COLLABORATION AGREEMENT</div>
   <h1>Spice to Synapse — Collaboration Agreement</h1>
-  <p class="lede">Fill in the fields below. Submitting compiles a complete copy of the agreement with your answers and opens a pre-filled email to NeuroMatrix BioSystems for review and countersignature — nothing is collected or stored by this page.</p>
+  <p class="lede">Fill in the fields below. Submitting saves your completed agreement to our team's private records and opens a pre-filled email to NeuroMatrix BioSystems for review and countersignature.</p>
 
   <form id="mou-form">
 
@@ -145,8 +146,8 @@ textarea{min-height:70px;resize:vertical;}
 <script>
 // ── Supabase setup ──────────────────────────────────────────────
 // Fill these in from: Project Settings → API (in your Supabase dashboard)
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";      // e.g. https://abcxyz.supabase.co
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";    // the public "anon" key, not the service_role key
+const SUPABASE_URL = "https://ykwdmgxpuvzdkljvgviy.supabase.co";      // e.g. https://abcxyz.supabase.co
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlrd2RtZ3hwdXZ6ZGtsanZndml5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMTQ2NTIsImV4cCI6MjExMTg5MDY1Mn0.KVWhMSSWk3AaZ19LJODfu3Qknh1CPpwpmIHHbslo7Iw";    // the public "anon" key, not the service_role key
 const supabaseClient = (SUPABASE_URL.startsWith("http"))
   ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
   : null;
@@ -233,5 +234,6 @@ Submitted via the Spice to Synapse online collaboration agreement form.`;
 });
 </script>
 
+<script src="s2s-fx.js" defer></script>
 </body>
 </html>
