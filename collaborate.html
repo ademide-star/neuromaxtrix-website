@@ -69,6 +69,7 @@ textarea{min-height:90px;resize:vertical;}
 .confirm{display:none;background:var(--green-dim);border:1px solid rgba(47,217,134,0.3);border-radius:8px;padding:14px 16px;margin-top:16px;font-size:12px;color:var(--text);}
 .confirm a{color:var(--cyan);}
 </style>
+<link rel="stylesheet" href="s2s-fx.css">
 </head>
 <body>
 
@@ -77,13 +78,15 @@ textarea{min-height:90px;resize:vertical;}
     <div class="logo-mark">🧬</div>
     <div><div class="logo-text">Spice to Synapse</div><div class="logo-sub">Collaboration Intake</div></div>
   </div>
-  <a class="header-link" href="index.html">← Home</a>
+  <a class="header-link" href="spice-to-synapse.html">← Home</a>
 </div>
 
 <div class="wrap">
   <div class="eyebrow">COLLABORATE WITH US</div>
   <h1>Let's work together</h1>
-  <p class="lede">Tell us a bit about yourself and what you're interested in. Submitting opens a pre-filled email to our team — nothing is collected or stored by this page.</p>
+  <p class="lede">Tell us a bit about yourself and what you're interested in. Submitting saves your details to our team's private records and also opens a pre-filled email copy.</p>
+
+  <div class="journey"><div><b>STEP 1</b><strong>Introduce yourself</strong>Pick a track below</div><div><b>STEP 2</b><strong>Agree the terms</strong>Short collaboration agreement</div><div><b>STEP 3</b><strong>Validate &amp; share</strong>Submit your findings</div></div>
 
   <div class="panel" style="margin-bottom:16px;">
     <div style="font-size:11px;font-weight:700;color:var(--cyan);font-family:'JetBrains Mono',monospace;letter-spacing:0.5px;margin-bottom:14px;">WHY COLLABORATE</div>
@@ -166,8 +169,8 @@ textarea{min-height:90px;resize:vertical;}
 <script>
 // ── Supabase setup ──────────────────────────────────────────────
 // Fill these in from: Project Settings → API (in your Supabase dashboard)
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";      // e.g. https://abcxyz.supabase.co
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";    // the public "anon" key, not the service_role key
+const SUPABASE_URL = "https://ykwdmgxpuvzdkljvgviy.supabase.co";      // e.g. https://abcxyz.supabase.co
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inlrd2RtZ3hwdXZ6ZGtsanZndml5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYzMTQ2NTIsImV4cCI6MjExMTg5MDY1Mn0.KVWhMSSWk3AaZ19LJODfu3Qknh1CPpwpmIHHbslo7Iw";    // the public "anon" key, not the service_role key
 const supabaseClient = (SUPABASE_URL.startsWith("http"))
   ? supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
   : null;
@@ -210,5 +213,6 @@ Sent from the Spice to Synapse collaboration intake form.`;
 });
 </script>
 
+<script src="s2s-fx.js" defer></script>
 </body>
 </html>
