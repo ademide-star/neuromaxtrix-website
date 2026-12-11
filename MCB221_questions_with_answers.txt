@@ -1,0 +1,1349 @@
+A: Leeuwenhoek is regarded as the Father of Microbiology.
+R: He worked as a cloth merchant in Holland.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Broth in Pasteur's swan-neck flask remained sterile although air could enter.
+R: Dust and microbes settled in the bend of the neck and did not reach the broth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Needham's boiled broth still developed microbial growth.
+R: Living organisms arise spontaneously from non-living broth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Redi's experiment showed that maggots arise directly from rotting meat.
+R: Maggots develop from eggs laid by flies.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Joseph Lister is known as the Father of Antiseptic Surgery.
+R: He introduced carbolic acid because it was known to destroy all endospores instantly.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Robert Koch identified the causative agent of tuberculosis.
+R: Koch received the 1905 Nobel Prize in Physiology or Medicine.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Virology is the study of fungi.
+R: Mycology is the study of viruses.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Koch's postulates require the suspected organism to be grown in pure culture.
+R: A pure culture is one that contains many species growing together.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Pasteur developed pasteurization.
+R: Pasteurization destroys all microorganisms including endospores.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Semmelweis reduced maternal mortality by introducing carbolic acid spray in surgery.
+R: Hand washing with chlorine solution reduces transmission of infection.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The Golden Age of Microbiology saw most major bacterial pathogens discovered.
+R: The Golden Age was followed by the introduction of many antimicrobial drugs in the twentieth century.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Species is the most specific rank in the taxonomic hierarchy.
+R: Domain is the broadest rank in the hierarchy.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Bacteria and Archaea are both prokaryotic.
+R: Both have identical cell wall and membrane chemistry.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Archaea are classified in the domain Eukarya.
+R: Many archaea are extremophiles.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Fungi are placed in the domain Eukarya.
+R: Their cell walls contain chitin.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: In Escherichia coli, the species epithet is written with a capital letter.
+R: The genus name is written with a capital letter.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Binomial names are italicized in print.
+R: Handwritten binomial names are underlined.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Prokaryotic DNA lies in a nucleoid.
+R: The nucleoid is enclosed by a double nuclear membrane.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Mitochondria are found in eukaryotic cells.
+R: Prokaryotic cells possess membrane-bound organelles such as the Golgi apparatus.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Kingdom ranks above Domain in classification.
+R: Class ranks above Phylum.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: The genus name may be abbreviated after its first full use.
+R: After first use, the species epithet is dropped and only the genus is needed to identify the species.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Methanogens belong to the domain Bacteria.
+R: Methanogens have a thick peptidoglycan wall typical of Gram-positive bacteria.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Penicillin is active against growing bacteria that have peptidoglycan walls.
+R: Penicillin blocks the cross-linking of peptidoglycan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Mycoplasma is naturally resistant to penicillin.
+R: Mycoplasma lacks a cell wall.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Gram-positive bacteria possess an outer membrane containing lipopolysaccharide.
+R: Gram-positive bacteria have a thick peptidoglycan layer.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Lipopolysaccharide can cause fever and septic shock.
+R: Its toxicity lies mainly in the O-antigen, which is identical in all species.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Bacterial endospores are reproductive structures that multiply the cell number.
+R: One vegetative cell normally forms one endospore under adverse conditions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The capsule of Streptococcus pneumoniae contributes to virulence.
+R: Capsules can be demonstrated by negative staining.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Fimbriae are the main organs of bacterial swimming.
+R: Fimbriae are helical filaments rotated by a basal body.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A peritrichous bacterium has flagella distributed all around the cell.
+R: Flagella are composed mainly of the protein flagellin.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Teichoic acids are found in Gram-positive cell walls.
+R: Gram-negative walls contain a thick multilayered peptidoglycan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Alpha-haemolysis appears as a completely clear zone around a colony.
+R: Alpha-haemolysis is complete lysis of red cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Vibrios are spherical bacteria arranged in clusters.
+R: Staphylococci are cocci arranged in grape-like clusters.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Endospores survive heat that kills vegetative cells.
+R: Their survival is due to very rapid metabolism that repairs damage during heating.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Fungal cell walls differ chemically from bacterial cell walls.
+R: Fungal walls contain chitin, whereas bacterial walls contain peptidoglycan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Yeasts are typically unicellular.
+R: Yeasts commonly reproduce by budding.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Coenocytic hyphae are divided into compartments by regular septa.
+R: Coenocytic hyphae are multinucleate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: A mycelium is a mass of hyphae.
+R: Each hypha is a chain of prokaryotic cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Thermally dimorphic fungi grow as yeasts at body temperature.
+R: Histoplasma can cause disease in humans.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Conidia are formed inside a sporangium.
+R: Sporangiospores are borne externally and unenclosed.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Rhizopus produces asexual spores within a sporangium.
+R: Rhizopus can cause mucormycosis in immunocompromised hosts.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Sexual spores are useful in classifying fungi.
+R: All fungi produce exactly the same type of sexual spore.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Saccharomyces is a mould used to make bread rise.
+R: It releases oxygen gas during fermentation of dough.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Trichophyton is a major cause of cholera.
+R: Trichophyton is a dermatophyte.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Lactophenol cotton blue is used to examine fungi microscopically.
+R: Moulds are commonly cultured on Sabouraud dextrose agar.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Viruses are obligate intracellular parasites.
+R: They lack ribosomes and independent metabolic machinery.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: A typical virion contains both DNA and RNA as its genome.
+R: The viral genome is protected by a protein capsid.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Enveloped viruses are readily inactivated by detergents.
+R: Their envelopes carry glycoprotein spikes.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Non-enveloped viruses generally persist longer on surfaces than enveloped viruses.
+R: Naked viruses acquire a host-derived lipid envelope during release.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: An icosahedron has 20 triangular faces.
+R: Tobacco mosaic virus has helical symmetry.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Retroviruses can synthesize DNA from an RNA template.
+R: They carry DNA polymerase obtained from bacterial cell walls.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Most viruses pass through ordinary bacterial filters.
+R: Viruses contain only one type of nucleic acid.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Viruses grow readily on nutrient agar.
+R: Nutrient agar contains no living host cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Capsomeres are subunits of the viral envelope lipid bilayer.
+R: Viral spikes are made of peptidoglycan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Influenza virus attaches to host cells using flagella.
+R: Neuraminidase is the peptidoglycan layer of the virion.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: T4 bacteriophage is described as having complex symmetry.
+R: It infects bacterial cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Poliovirus is an enveloped virus.
+R: Poliovirus is highly susceptible to stomach acid.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Photoautotrophs can use carbon dioxide as their carbon source.
+R: Cyanobacteria have a Gram-negative type of cell wall.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Chemoheterotrophs obtain carbon from organic compounds.
+R: Nitrifying bacteria are typical chemoheterotrophs.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Obligate anaerobes are harmed by oxygen.
+R: Clostridium species can form endospores.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Facultative anaerobes grow only in the absence of oxygen.
+R: Escherichia coli can grow with or without oxygen.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Facilitated diffusion moves solutes against a concentration gradient.
+R: Facilitated diffusion uses carrier proteins.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Simple diffusion can accumulate nutrients against a steep gradient.
+R: It uses ATP to move solutes down their concentration gradient.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: There is no net increase in cell number during the lag phase.
+R: Cells in this phase are dead and cannot synthesize anything.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Log-phase cells are especially susceptible to many antibiotics.
+R: Log-phase cells are dormant and have almost no metabolic activity.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: In the stationary phase all bacterial cells have stopped living.
+R: Nutrient depletion limits further population growth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Mycobacterium tuberculosis forms visible colonies more slowly than Escherichia coli.
+R: It is usually demonstrated by the Ziehl–Neelsen method.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Turbidity measurement counts only viable cells.
+R: Dead cells in a suspension also scatter light.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Microaerophiles grow best at reduced oxygen tension.
+R: Helicobacter pylori is an example of a microaerophile.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Autoclaving destroys bacterial endospores.
+R: Autoclave tape is used to monitor loads.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Boiling at 100°C for 10 minutes guarantees sterilization.
+R: All endospores are killed instantly at 100°C.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Disinfection and sterilization mean the same thing.
+R: Sterilization destroys all forms of microbial life.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Antiseptics are applied to living tissue.
+R: They are strong enough to sterilize living tissue completely.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Membrane filtration is useful for heat-sensitive liquids.
+R: It kills bacteria by heating them on the membrane surface.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: A 0.22 micrometre filter reliably removes all viruses.
+R: Many viruses are small enough to pass through its pores.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: UV radiation is used mainly for surfaces and air.
+R: UV has poor penetrating power.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Gamma radiation is used to sterilize some medical devices.
+R: It makes the treated items radioactive, which maintains sterility.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Seventy percent ethanol is not a reliable sporicide.
+R: Seventy percent ethanol evaporates quickly.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Ethylene oxide is used for heat-sensitive plastics.
+R: Ethylene oxide is toxic and treated items require aeration.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Tyndallization is a single exposure to dry heat at 180°C.
+R: Spores are killed because they cannot germinate between treatments.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A phenol coefficient greater than 1 indicates an agent less effective than phenol.
+R: The phenol coefficient compares a disinfectant with phenol.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: An autoclave is usually sited apart from the clean inoculation area.
+R: It must be operated in the open flame of the inoculation bench.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: An ordinary fume hood sterilizes cultures placed inside it.
+R: It works by heating the inside air to 121°C.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: An inoculating loop is flamed before use.
+R: Loops are used to streak plates in quadrants.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: A hot loop should be plunged immediately into a culture.
+R: A hot loop can spatter and create aerosols.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Immersion oil improves resolution with the 100× objective.
+R: Its refractive index is the same as that of air.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Coarse focus should be used freely with the oil immersion objective.
+R: The oil objective has a very long working distance.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Fungal cultures are often incubated at about 25°C.
+R: Many fungi grow well near room temperature.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Kovac's reagent is used in the indole test.
+R: Crystal violet is used as a staining reagent.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Sharps are discarded with general paper waste.
+R: Sharps can puncture skin and transmit infection.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: A spectrophotometer can estimate bacterial growth.
+R: It measures the turbidity of a suspension as optical density.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Agar is a common solidifying agent in culture media.
+R: Most bacteria rapidly digest agar as their main carbon source.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Basic dyes readily stain bacterial cells.
+R: Basic dyes are negatively charged and are repelled by the background.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Nigrosin is used for negative staining.
+R: It is a basic dye that binds strongly to the cell interior.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Gram-positive bacteria remain purple after proper decolorization.
+R: They retain the dye because they have an outer lipopolysaccharide membrane.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: In the Gram stain, iodine acts as the counterstain.
+R: Safranin acts as the mordant.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Over-decolorization may make Gram-positive cells appear Gram-negative.
+R: Excess decolorizer removes the primary stain complex from them.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Mycobacteria resist acid-alcohol decolorization after Ziehl–Neelsen staining.
+R: Mycobacterium tuberculosis is an obligate aerobe.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Acid-fast bacilli appear blue in a Ziehl–Neelsen preparation.
+R: Methylene blue is the counterstain.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: In the India ink method, the capsule appears as a clear halo.
+R: The capsule binds India ink more strongly than the background does.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Smears for capsule demonstration should be strongly heat-fixed.
+R: Heating can shrink or destroy the capsule.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Malachite green is steamed onto smears in spore staining.
+R: Heat helps the dye penetrate the resistant spore.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Spores appear green in the Schaeffer–Fulton stain.
+R: Safranin is used to counterstain the vegetative cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Known Gram-positive and Gram-negative controls are unnecessary in Gram staining.
+R: The decolorization step has no effect on the result.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: IgG can provide passive immunity to the fetus.
+R: IgG is the most abundant immunoglobulin in serum.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: IgM is very efficient at agglutination.
+R: IgM is a monomer with a single antigen-binding site.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: IgE is the most abundant antibody in serum.
+R: IgE is involved in allergic reactions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: IgA is important in mucosal immunity.
+R: It is the main antibody in many body secretions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: An IgG monomer has two heavy and two light chains.
+R: Its chains are held together partly by disulfide bonds.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: The Fc region is the main antigen-binding site.
+R: The Fab regions interact mainly with immune effector cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A secondary response is slower than a primary response.
+R: Memory cells are destroyed completely after the first exposure.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A single low IgG titre proves that an infection is currently active.
+R: IgG appears before IgM in a primary response.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Precipitation tests use particulate antigens such as whole red cells.
+R: Agglutination tests detect clumping of particles.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: ELISA results can be read as a colour change.
+R: An enzyme label acts on a substrate to give a coloured product.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Group O red cells agglutinate with both anti-A and anti-B.
+R: Group O red cells lack A and B antigens.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: A frameshift can result from deleting a single base in a coding sequence.
+R: Mutations may arise spontaneously during replication.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Every point mutation changes the amino acid sequence.
+R: The genetic code is degenerate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: UV light is mutagenic.
+R: It promotes formation of thymine dimers in DNA.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Transformation requires a sex pilus.
+R: Transformation involves uptake of free DNA.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Transduction transfers bacterial genes between cells.
+R: It requires a sex pilus joining the two bacterial cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Conjugation requires contact between donor and recipient.
+R: Free DNA from the environment is the source in conjugation.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Plasmids can spread antibiotic resistance rapidly.
+R: Many carry resistance genes and can be transferred horizontally.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Efflux pumps make bacteria more susceptible to antibiotics.
+R: They increase the accumulation of drug inside the cell.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A nonsense mutation creates a premature stop codon.
+R: Photoreactivation is a mechanism of DNA repair.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: An F⁻ cell is the usual donor in conjugation.
+R: An F⁻ cell carries the fertility factor.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A mutation is a temporary, non-heritable change in phenotype.
+R: Mutations can be spontaneous or induced.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Coliforms are used as indicators of faecal contamination of water.
+R: They are found only in water and never in the intestine.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Detection of coliforms proves that cholera organisms are present.
+R: Coliforms indicate a possible risk of faecal pathogens.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The MPN method gives a statistical estimate of coliform density.
+R: It is based on the pattern of positive tubes across dilutions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: A Durham tube is used to measure the pH of a broth.
+R: Acid produced by bacteria is trapped inside the inverted tube.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Rhizobium contributes to the fertility of soil under legumes.
+R: Rhizobium is a Gram-negative rod.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Nitrosomonas converts nitrite to nitrate.
+R: Nitrobacter converts ammonia to nitrite.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Denitrification returns nitrogen to the atmosphere.
+R: Denitrifying bacteria reduce nitrate to gaseous nitrogen.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Air is a natural habitat in which most bacteria multiply actively.
+R: Air lacks the moisture and nutrients needed for sustained growth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: A negative phosphatase test suggests adequate pasteurization of milk.
+R: Milk alkaline phosphatase is destroyed by proper pasteurization.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Salting helps preserve food.
+R: Salt makes water rush into microbial cells and burst them.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Activated sludge treatment is a primary physical settling process.
+R: Settling removes some suspended solids from wastewater.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Actinomycetes give soil an earthy odour.
+R: They produce geosmin.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: An ideal antimicrobial agent is equally toxic to microbe and host.
+R: Selective toxicity means killing every kind of living cell.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Tetracyclines inhibit bacterial protein synthesis.
+R: Bacterial ribosomes are of the 80S type.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Sulfonamides interfere with folate synthesis.
+R: Sulfonamides may be combined with trimethoprim.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Polymyxins act primarily on DNA gyrase.
+R: Fluoroquinolones act primarily on the cell membrane.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Rifampicin inhibits bacterial cell wall synthesis.
+R: It binds D-alanyl-D-alanine in peptidoglycan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Mueller–Hinton agar is commonly used for the Kirby–Bauer test.
+R: The test is interpreted by measuring zone diameters in millimetres.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: A heavier inoculum than 0.5 McFarland may produce falsely small zones.
+R: More bacteria are able to overwhelm the diffusing antibiotic.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Disc diffusion directly gives the exact MIC value.
+R: MIC is the lowest concentration that prevents visible growth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The largest zone always identifies the most potent drug among different antibiotics.
+R: Zone size also depends on how well each drug diffuses and has its own breakpoints.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The E-test can estimate MIC.
+R: It uses a disc containing no antibiotic as the measuring device.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Beta-lactamase producing bacteria may resist penicillin.
+R: Penicillins were among the earliest antibiotics in clinical use.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Broad-spectrum antibiotics can disturb normal flora.
+R: They act only on a single species of pathogen.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C

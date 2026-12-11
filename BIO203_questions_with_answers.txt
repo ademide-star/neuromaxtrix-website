@@ -1,0 +1,1349 @@
+A: Water changes temperature very quickly when heated.
+R: Water has a very low specific heat capacity.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Ice floats on liquid water.
+R: Ice is denser than liquid water.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Water dissolves many ionic substances.
+R: Water reaches its maximum density at about 4°C.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Isotopes of an element have different atomic numbers.
+R: Isotopes differ in their number of neutrons.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Water molecules show cohesion.
+R: Water is released during dehydration synthesis.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: A cation is formed when an atom gains electrons.
+R: Gaining electrons gives an atom a net positive charge.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Sweating cools the body.
+R: Sweat cools the skin because water has a very low heat of vaporization.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: A population consists of all the different species living in an area.
+R: A community consists of interacting populations of different species.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The cell is the basic unit of life.
+R: All cells contain a membrane-bound nucleus.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Pure water at 25°C has a pH of 7.
+R: Water has a high heat of vaporization.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Humans cannot digest cellulose with their own enzymes.
+R: Cellulose is made of amino acids joined by peptide bonds.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Sucrose is made of two glucose units.
+R: Maltose is made of glucose and fructose.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Starch is a storage carbohydrate in plants.
+R: Cellulose is a major component of plant cell walls.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Glycogen can release glucose rapidly.
+R: Glycogen is stored in the liver and muscles.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Chitin is a structural protein in arthropod exoskeletons.
+R: Arthropods use their exoskeleton for protection.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Insulin lowers blood glucose.
+R: It promotes the breakdown of liver glycogen into glucose.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Lactose is a disaccharide found in milk.
+R: It is an important source of energy for infants.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Insoluble fibre is completely digested into glucose in the stomach.
+R: Human gastric juice contains cellulase.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: All carbohydrates taste sweet and are single sugar units.
+R: Polysaccharides contain many monosaccharide units.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Glycoproteins on cell surfaces participate in cell recognition.
+R: Their carbohydrate chains are identical on every cell type.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Phospholipids form bilayers in water.
+R: Phospholipids contain a phosphate group and are made by living cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Unsaturated fats are usually solid at room temperature.
+R: Their cis double bonds pack the chains more tightly.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Three water molecules are released when a triglyceride is formed.
+R: Three ester bonds join three fatty acids to glycerol.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Cholesterol is a triglyceride.
+R: Cholesterol has four fused carbon rings.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Essential fatty acids must be obtained from the diet.
+R: The human body produces them in large excess.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Saturated fatty acids contain no carbon–carbon double bonds.
+R: Triglycerides serve as energy stores.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Lipids are generally insoluble in water.
+R: They consist mostly of highly polar groups.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Carbohydrates yield more energy per gram than fats.
+R: Fats are more oxidized than carbohydrates.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Steroid hormones such as cortisol are derived from cholesterol.
+R: Cholesterol is also a component of animal cell membranes.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: The primary structure of a protein is its amino acid sequence.
+R: It is held together chiefly by hydrogen bonds between side chains.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: The alpha-helix is a secondary structure.
+R: It is stabilized by hydrogen bonds in the polypeptide backbone.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Every protein has a quaternary structure.
+R: Quaternary structure requires only one polypeptide chain.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Denaturation can abolish protein function.
+R: Some denatured proteins can refold when conditions are restored.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Heat denaturation breaks all peptide bonds in a protein.
+R: Denaturation mainly disrupts weak interactions that maintain shape.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Phenylalanine is an essential amino acid.
+R: The human body readily synthesizes it from glucose.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Immunoglobulins are proteins with a defensive role.
+R: Keratin is a structural protein.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: A single amino acid change can alter protein function.
+R: The primary sequence has no influence on how a chain folds.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Proteins are polymers of nucleotides.
+R: Amino acids are joined by peptide bonds.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Disulfide bridges are weak hydrogen bonds between water molecules.
+R: They form between any two glycine residues.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: DNA strands in a double helix are antiparallel.
+R: Adenine and guanine are purines.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: RNA contains thymine in place of uracil.
+R: DNA contains deoxyribose sugar.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: In double-stranded DNA the amount of adenine equals that of thymine.
+R: Adenine pairs specifically with cytosine.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Purines have a double-ring structure.
+R: Cytosine and thymine are purines.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: DNA rich in A–T pairs is always more heat stable than DNA rich in G–C pairs.
+R: An A–T pair has more hydrogen bonds than a G–C pair.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A nucleotide consists only of a sugar and a base.
+R: A nucleoside contains a phosphate group.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: tRNA carries amino acids to ribosomes.
+R: Many RNA molecules fold by internal base pairing.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: mRNA is read in groups of three bases.
+R: Each codon consists of two bases.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: The sugar–phosphate backbone lies on the outside of the DNA helix.
+R: DNA is found in the nucleus of eukaryotic cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Enzymes increase reaction rate.
+R: They increase the activation energy.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Enzymes change the equilibrium constant of a reaction.
+R: Enzymes speed up the forward and reverse reactions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: A competitive inhibitor can be overcome by adding more substrate.
+R: Enzyme activity is also affected by pH.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Reaction rate rises indefinitely as substrate concentration increases.
+R: Enzyme active sites become saturated at high substrate concentration.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Km is the substrate concentration giving half of Vmax.
+R: A lower Km usually indicates weaker affinity for substrate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: The induced-fit model proposes that the active site is completely rigid.
+R: The lock-and-key model proposes that the site changes shape on binding.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Very high temperatures reduce enzyme activity.
+R: Excess heat creates new active sites on the enzyme.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Many enzymes require cofactors.
+R: Isomerases rearrange atoms within a molecule.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Ligases hydrolyse bonds using water.
+R: Hydrolases join two molecules using ATP.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Allosteric enzymes are useful in metabolic regulation.
+R: Effectors binding away from the active site can alter their activity.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Bile aids the digestion of fats.
+R: It contains the main lipase that hydrolyses triglycerides.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Bile is produced by the gallbladder.
+R: The gallbladder stores and concentrates bile.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Pepsin works best in the alkaline contents of the ileum.
+R: Bile makes the stomach strongly alkaline.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Villi increase absorption in the small intestine.
+R: The small intestine is divided into duodenum, jejunum and ileum.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Salivary amylase begins the digestion of proteins.
+R: Saliva moistens food for swallowing.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Secretin stimulates the pancreas to release bicarbonate.
+R: Secretin is released by cells of the duodenum.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Herbivores usually have long digestive tracts.
+R: Plant material requires no microbial or enzymatic digestion.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Kwashiorkor is caused by deficiency of vitamin C.
+R: Vitamin C is a fat-soluble vitamin.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Magnesium deficiency causes chlorosis in plants.
+R: Magnesium is the central atom of chlorophyll.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Parasympathetic stimulation generally inhibits digestion.
+R: Sympathetic stimulation generally enhances digestion.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Glycolysis can occur without oxygen.
+R: It takes place in the mitochondrial matrix.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Glycolysis gives a net gain of 2 ATP per glucose.
+R: Glycolysis produces two molecules of pyruvate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Oxygen is the final electron acceptor in aerobic respiration.
+R: It donates electrons to NADH at Complex I.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Complex II pumps more protons than Complex I.
+R: Complex II receives electrons from succinate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The Krebs cycle occurs in the cytoplasm of eukaryotic cells.
+R: Glycolysis occurs in the mitochondrial matrix.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: ATP synthase pumps electrons into the nucleus to make ATP.
+R: ATP synthase is located in the outer nuclear membrane.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Fermentation regenerates NAD⁺.
+R: This allows glycolysis to continue without oxygen.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Human muscle produces ethanol during oxygen shortage.
+R: Muscle cells reduce pyruvate to lactate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Pyruvate is converted to acetyl-CoA before entering the Krebs cycle.
+R: This step releases oxygen gas.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Oxygen released in photosynthesis comes from water.
+R: Water is formed, not split, during the light-dependent reactions.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: The Calvin cycle occurs in the thylakoid membrane.
+R: The Calvin cycle uses ATP and NADPH.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: C4 plants show reduced photorespiration.
+R: They concentrate carbon dioxide around RuBisCO in bundle sheath cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: CAM plants open their stomata mainly at night.
+R: Pineapple is an example of a CAM plant.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Carotenoids protect chlorophyll from photo-oxidative damage.
+R: Carotenoids absorb mainly in the blue region of the spectrum.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Leaves look green because chlorophyll absorbs green light most strongly.
+R: Chlorophyll absorbs mainly red and blue light.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: The first stable product of C3 fixation is a three-carbon compound.
+R: RuBisCO adds carbon dioxide to RuBP, giving 3-phosphoglycerate.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Photosynthetic rate increases without limit as light intensity rises.
+R: Other factors eventually become limiting.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Light-dependent reactions supply the Calvin cycle with ATP and NADPH.
+R: The Calvin cycle releases oxygen from carbon dioxide.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Transcription produces RNA from a DNA template.
+R: In eukaryotes the primary transcript may be modified before leaving the nucleus.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Translation takes place in the nucleus of eukaryotes.
+R: Ribosomes assemble amino acids according to mRNA.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: AUG is a stop codon.
+R: AUG codes for tryptophan.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: During transcription, adenine in the DNA template is matched by uracil in the RNA.
+R: RNA uses uracil where DNA would use thymine.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: A poly-A tail is added to the 5' end of eukaryotic mRNA.
+R: A cap is added to the 3' end.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: The genetic code is degenerate.
+R: Several codons can specify the same amino acid.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: DNA replication is semi-conservative.
+R: Both parental strands remain together in one daughter molecule.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: All proteins are fully active the instant the first peptide bond forms.
+R: Polypeptides can never be modified after translation.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Reverse transcription transfers information from RNA to DNA.
+R: It is the usual route of protein synthesis in human cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Membranes are described as a fluid mosaic.
+R: Membranes contain carbohydrate chains on their outer face.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Red blood cells burst in pure water.
+R: Pure water is hypertonic to their cytoplasm.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: The sodium–potassium pump is a form of active transport.
+R: It moves ions passively down their gradients without energy.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Osmosis requires direct use of ATP.
+R: Water moves from higher to lower water concentration.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Plant cells normally do not burst in hypotonic solutions.
+R: Plant cells contain chloroplasts.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Facilitated diffusion moves substances up their gradient.
+R: It requires ATP for every molecule moved.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Cholesterol influences membrane fluidity.
+R: Carbohydrate chains occur on the outer membrane surface.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: A 0.9% sodium chloride solution causes red cells to crenate.
+R: It is isotonic with human red cells.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Phagocytosis is a form of endocytosis.
+R: The membrane engulfs large particles into a vesicle.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: The proximal convoluted tubule reabsorbs most filtered water and solutes.
+R: The glomerulus is a capillary network.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: ADH reduces urine volume.
+R: ADH is released into the blood from the posterior pituitary.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Aldosterone increases sodium excretion.
+R: It promotes sodium reabsorption in the distal nephron.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Large plasma proteins are normally abundant in glomerular filtrate.
+R: The filtration barrier restricts their passage.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Freshwater fish produce large volumes of dilute urine.
+R: Water tends to leave their bodies by osmosis.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Ammonia is less toxic than urea.
+R: Urea requires more water than ammonia for safe removal.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: The descending limb of the loop of Henle is permeable to water.
+R: Water leaves it into the concentrated medulla.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Flatworms excrete through flame cells.
+R: Insects excrete through Malpighian tubules.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Marine bony fish drink seawater.
+R: They gain water continuously by osmosis from the sea.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Osmoconformers maintain body fluids very different in osmolarity from their surroundings.
+R: Osmoregulators control their internal osmolarity.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Auxin promotes cell elongation.
+R: Auxin is produced in shoot apical meristems.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Cytokinins mainly inhibit cell division.
+R: Cytokinins are involved in senescence promotion only.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Gibberellins can break seed dormancy.
+R: Abscisic acid maintains seed dormancy.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Abscisic acid helps plants during drought.
+R: It promotes wide opening of stomata.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Ethylene is a liquid hormone that delays fruit ripening.
+R: Ethylene is a gas that can spread between fruits.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Cytokinins can counteract apical dominance.
+R: They stimulate the growth of lateral buds.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Auxin is synthesized mainly in mature bark.
+R: Auxin influences vascular tissue differentiation.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Gibberellins promote stem elongation.
+R: They induce and maintain seed dormancy.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Ethylene promotes leaf abscission.
+R: Auxins are used by gardeners to root cuttings.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Negative feedback drives a variable further from its set point.
+R: The response in negative feedback reinforces the stimulus.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Positive feedback is the commonest means of keeping body temperature constant.
+R: Positive feedback reverses a deviation from the set point.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Reflex actions are very rapid.
+R: Reflexes often have a protective function.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: The cerebellum controls conscious reasoning and planning.
+R: The cerebellum coordinates movement and balance.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Depolarization of a neuron is mainly due to sodium entry.
+R: Potassium entry causes the rising phase of the action potential.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Insulin and glucagon have opposing effects on blood glucose.
+R: Both hormones are secreted by the pancreas.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: ADH is released from the posterior pituitary.
+R: Oxytocin stimulates uterine contraction during childbirth.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Parathyroid hormone lowers blood calcium.
+R: Calcitonin raises blood calcium.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Vasodilation in skin helps the body lose heat.
+R: It reduces blood flow near the body surface.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Fish have a complete double circulation.
+R: Blood passes through a fish heart twice in each circuit.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: The frog heart has four chambers.
+R: Amphibians use both lungs and skin for gas exchange.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Mammals keep oxygenated and deoxygenated blood separate.
+R: Mammals are able to maintain a constant body temperature.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: All arteries carry oxygenated blood.
+R: The pulmonary artery carries deoxygenated blood to the lungs.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Insects have an open circulatory system.
+R: Their blood is always confined within arteries, capillaries and veins.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Xylem mainly transports sugars from leaves.
+R: Phloem mainly transports water from roots.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Transpiration helps draw water up the xylem.
+R: It creates tension that pulls the continuous water column.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Platelets help prevent blood loss.
+R: Red blood cells transport oxygen.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Phloem loading involves movement of sugar into sieve tubes.
+R: Plants pump this sugar solution using a muscular heart.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Asexual reproduction produces offspring genetically similar to the parent.
+R: It involves no fusion of gametes.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Sexual reproduction increases genetic variation.
+R: Sexual reproduction generally costs more time and energy than asexual reproduction.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: B
+
+A: Parthenogenesis requires fertilization of the egg.
+R: In parthenogenesis an egg develops without sperm.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
+
+A: Hydra reproduces only by binary fission.
+R: In budding the parent splits into two equal halves.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: Asexual reproduction is slow because two mates are required.
+R: Asexual offspring show very high genetic diversity.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: E
+
+A: A genetically uniform population can be vulnerable to a new disease.
+R: Its members are likely to share the same susceptibility.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Fertilization is the fusion of male and female gametes.
+R: Gametes are normally diploid in animals.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: C
+
+A: Vegetative propagation is useful in agriculture.
+R: It preserves desirable characters of the parent plant.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: A
+
+A: Pollination and fertilization are identical processes.
+R: Pollination is the transfer of pollen to a stigma.
+A. Both A and R are true, and R correctly explains A
+B. Both A and R are true, but R does not explain A
+C. A is true, but R is false
+D. A is false, but R is true
+E. Both A and R are false
+ANSWER: D
