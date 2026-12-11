@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeuroMatrix CBT Admin</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f3f8f4;color:#16241a}
+header{position:sticky;top:0;background:#14693a;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+main{max-width:980px;margin:auto;padding:16px}.card{background:#fff;border:1px solid #cfe3d5;border-radius:10px;padding:18px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:1.1rem}input,select,button,textarea{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid #9bbfa7}
+input,select,textarea{margin:4px 0 8px}textarea{width:100%;min-height:90px}
+button{background:#14693a;color:#fff;cursor:pointer}button.alt{background:#fff;color:#14693a}button.del{background:#fff;color:#a11;border-color:#d9a0a0;padding:3px 8px}button:disabled{opacity:.5}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.code{font:700 1.4rem ui-monospace,monospace;letter-spacing:.12em;background:#dff1e4;padding:4px 12px;border-radius:8px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e3efe6;white-space:nowrap}th{background:#eef6f0}
+#msg{color:#a11;min-height:1.5em}.ok{color:#14693a}small{color:#4b6354}
+</style></head><body>
+<header><strong>NeuroMatrix CBT Admin</strong><span id="status"></span></header>
+<main id="app"></main>
+<script>
+const URL_ = 'https://sjamubzqnupcdhpprxvs.supabase.co';
+const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNqYW11YnpxbnVwY2RocHByeHZzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NDkyNzEsImV4cCI6MjExMjIyNTI3MX0.wYUkDHm_rQv3iDllyVeauiNxZoOhmH6oRMnUnceY3JU';
+const app = document.getElementById('app'), statusEl = document.getElementById('status');
+let PASS = sessionStorage.getItem('nm_admin') || '', rows = [], cfg = null, filter = '';
+
+const el = (tag, props={}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+async function api(action, args={}){
+  const r = await fetch(URL_ + '/rest/v1/rpc/nm_admin', {method:'POST',
+    headers:{apikey:KEY, Authorization:'Bearer '+KEY, 'Content-Type':'application/json'},
+    body:JSON.stringify({p_pass:PASS, p_action:action, p_args:args})});
+  const d = await r.json().catch(()=>null);
+  if(!r.ok) throw new Error((d && d.message) || 'Server error ' + r.status);
+  if(d && d.error) throw new Error(d.error);
+  return d;
+}
+
+/* ---------- export helpers ---------- */
+const HEAD = ['Course','Matric','Name','Score','Total','Percent','Answered','Status','Started','Submitted'];
+const when = s => { if(!s) return ''; const d = new Date(s), p = n => String(n).padStart(2,'0');
+  return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`; };
+const line = r => [r.course, r.matric, r.name, r.score, r.total, r.total ? Math.round(r.score/r.total*1000)/10 : 0, r.answered, r.status, when(r.started_at), when(r.submitted_at)];
+function download(name, blob){ const a = el('a',{href:URL.createObjectURL(blob),download:name}); document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000); }
+const stamp = () => new Date().toISOString().slice(0,16).replace(/[-:T]/g,'');
+
+function exportCSV(list){
+  const q = v => /[",\n\r]/.test(String(v)) ? '"'+String(v).replace(/"/g,'""')+'"' : String(v);
+  const csv = [HEAD, ...list.map(line)].map(r => r.map(q).join(',')).join('\r\n');
+  download(`nm_results_${stamp()}.csv`, new Blob(['\ufeff'+csv], {type:'text/csv;charset=utf-8'}));
+}
+
+// Minimal .xlsx writer (no external library): a stored ZIP of XML parts, one sheet per course.
+const CRC = (()=>{ const t=[]; for(let n=0;n<256;n++){ let c=n; for(let k=0;k<8;k++) c = c&1 ? 0xEDB88320^(c>>>1) : c>>>1; t[n]=c>>>0; } return t; })();
+const crc32 = b => { let c=0xFFFFFFFF; for(const x of b) c = CRC[(c^x)&255]^(c>>>8); return (c^0xFFFFFFFF)>>>0; };
+function zip(files){
+  const enc = new TextEncoder(), u16 = n=>[n&255,n>>8&255], u32 = n=>[n&255,n>>8&255,n>>16&255,n>>>24&255];
+  const out = [], cen = []; let off = 0;
+  for(const [name,txt] of files){
+    const nb = enc.encode(name), db = enc.encode(txt), crc = crc32(db);
+    const lh = new Uint8Array([0x50,0x4b,3,4,...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(crc),...u32(db.length),...u32(db.length),...u16(nb.length),...u16(0)]);
+    cen.push(new Uint8Array([0x50,0x4b,1,2,...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0x21),...u32(crc),...u32(db.length),...u32(db.length),...u16(nb.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)]), nb);
+    out.push(lh, nb, db); off += lh.length + nb.length + db.length;
+  }
+  const cs = cen.reduce((s,b)=>s+b.length,0);
+  return new Blob([...out, ...cen, new Uint8Array([0x50,0x4b,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(cs),...u32(off),...u16(0)])],
+    {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function exportXLSX(list){
+  const esc = s => String(s).replace(/[<>&"]/g, c => ({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c])).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'');
+  const groups = {}; list.forEach(r => (groups[r.course] = groups[r.course] || []).push(r));
+  const names = Object.keys(groups).length ? Object.keys(groups) : ['Results'];
+  const sheet = rs => '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols><col min="1" max="10" width="16" customWidth="1"/><col min="3" max="3" width="30" customWidth="1"/></cols><sheetData>' +
+    [HEAD, ...rs.map(line)].map((r,i) => `<row r="${i+1}">` + r.map((v,j) => {
+      const ref = 'ABCDEFGHIJ'[j] + (i+1);
+      return typeof v === 'number' ? `<c r="${ref}"><v>${v}</v></c>` : `<c r="${ref}" t="inlineStr"><is><t>${esc(v)}</t></is></c>`;
+    }).join('') + '</row>').join('') + '</sheetData></worksheet>';
+  const X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+  const files = [
+    ['[Content_Types].xml', X+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+      names.map((_,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('') + '</Types>'],
+    ['_rels/.rels', X+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+    ['xl/workbook.xml', X+'<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>' +
+      names.map((n,i)=>`<sheet name="${esc(n).slice(0,31)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('') + '</sheets></workbook>'],
+    ['xl/_rels/workbook.xml.rels', X+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      names.map((_,i)=>`<Relationship Id="rId${i+1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('') + '</Relationships>'],
+    ...names.map((n,i)=>[`xl/worksheets/sheet${i+1}.xml`, sheet(groups[n] || [])])
+  ];
+  download(`nm_results_${stamp()}.xlsx`, zip(files));
+}
+
+/* ---------- screens ---------- */
+function login(err=''){
+  const pw = el('input',{type:'password',autocomplete:'current-password',style:'width:100%'}), msg = el('div',{id:'msg',textContent:err});
+  const go = el('button',{textContent:'Sign in'});
+  const run = async () => { go.disabled = true; PASS = pw.value; msg.textContent = '';
+    try{ cfg = await api('settings'); sessionStorage.setItem('nm_admin', PASS); await load(); }
+    catch(e){ PASS = ''; msg.textContent = e.message; go.disabled = false; } };
+  go.onclick = run; pw.onkeydown = e => { if(e.key === 'Enter') run(); };
+  app.replaceChildren(el('div',{className:'card',style:'max-width:380px;margin:40px auto'}, el('h2',{textContent:'Admin sign in'}),
+    el('label',{textContent:'Admin password'}), pw, go, msg));
+  statusEl.textContent = '';
+}
+
+async function load(note=''){
+  try{ [cfg, {rows}] = await Promise.all([api('settings'), api('results')]); }
+  catch(e){ return login(e.message); }
+  dash(note);
+}
+
+function dash(note=''){
+  const msg = el('div',{id:'msg',textContent:note,className:note?'ok':''});
+  const say = (t,good) => { msg.textContent = t; msg.className = good ? 'ok' : ''; };
+  const act = async (fn, okText) => { try{ await fn(); await load(okText || note); }catch(e){ say(e.message); } };
+
+  // access code
+  const code = el('input',{value:cfg.code,size:10,style:'text-transform:uppercase'});
+  const codeCard = el('div',{className:'card'}, el('h2',{textContent:'Access code'}),
+    el('div',{className:'row'}, el('span',{className:'code',textContent:cfg.code}), code,
+      el('button',{textContent:'Change code',onclick:()=>act(()=>api('set_code',{code:code.value}),'Access code updated')})),
+    el('small',{textContent:'Every student uses this one code together with their own matric number.'}));
+
+  // courses
+  const courseCard = el('div',{className:'card'}, el('h2',{textContent:'Tests'}));
+  for(const c of cfg.courses){
+    const sec = el('input',{type:'number',min:10,value:c.seconds,style:'width:90px'}), open = el('input',{type:'checkbox',checked:c.is_open});
+    courseCard.append(el('div',{className:'row'}, el('b',{textContent:`${c.code} ${c.title}`,style:'min-width:240px'}),
+      el('label',{},'Seconds ',sec), el('label',{},open,' Open'),
+      el('button',{className:'alt',textContent:'Save',onclick:()=>act(()=>api('set_course',{course:c.code,seconds:+sec.value,is_open:open.checked}),`${c.code} saved`)})));
+  }
+  courseCard.append(el('small',{textContent:'A new duration applies to students who have not started yet. Tests must be Open before anyone can start.'}));
+
+  // students
+  const box = el('textarea',{placeholder:'One student per line:  matric number, full name\nExample:  SAC/2024/001, Ada Okafor'});
+  const stuCard = el('div',{className:'card'}, el('h2',{textContent:`Students on the list: ${cfg.students}`}), box,
+    el('button',{textContent:'Add students',onclick:()=>act(async()=>{
+      const list = box.value.split(/\r?\n/).map(l=>{ const i = l.search(/[,\t]/); return i<0 ? null : {matric:l.slice(0,i).trim(), name:l.slice(i+1).trim().replace(/^"|"$/g,'')}; }).filter(Boolean);
+      if(!list.length) throw new Error('Use the format: matric, name (one per line)');
+      const d = await api('add_students',{rows:list}); note = `${d.added} new student(s) added`; box.value = '';
+    })}),
+    el('small',{textContent:' Only matric numbers on this list can take the test. Re-adding a matric updates the name.'}));
+
+  // results
+  const courses = [...new Set(rows.map(r=>r.course))];
+  const shown = rows.filter(r => !filter || r.course === filter);
+  const sel = el('select',{onchange:()=>{filter = sel.value; dash(msg.textContent);}}, el('option',{value:'',textContent:'All courses'}),
+    ...courses.map(c=>el('option',{value:c,textContent:c,selected:c===filter})));
+  const done = shown.filter(r=>r.status==='Submitted');
+  const avg = done.length ? (done.reduce((s,r)=>s+(r.total?r.score/r.total:0),0)/done.length*100).toFixed(1) : '0';
+  const tbl = el('table',{}, el('thead',{}, el('tr',{}, ...HEAD.map(h=>el('th',{textContent:h})), el('th'))),
+    el('tbody',{}, ...shown.map(r => el('tr',{}, ...line(r).map(v=>el('td',{textContent:v})),
+      el('td',{}, el('button',{className:'del',textContent:'Reset',title:'Delete this attempt so the student can retake',onclick:()=>{
+        if(confirm(`Delete ${r.name}'s ${r.course} attempt? They will be able to take the test again.`)) act(()=>api('reset',{matric:r.matric,course:r.course}),'Attempt reset');
+      }}))))));
+  const resCard = el('div',{className:'card'}, el('h2',{textContent:`Results: ${shown.length} attempt(s), ${done.length} submitted, average ${avg}%`}),
+    el('div',{className:'row'}, sel, el('button',{textContent:'Refresh',className:'alt',onclick:()=>act(async()=>{},'Refreshed')}),
+      el('button',{textContent:'Download CSV',disabled:!shown.length,onclick:()=>exportCSV(shown)}),
+      el('button',{textContent:'Download Excel',disabled:!shown.length,onclick:()=>exportXLSX(shown)})),
+    el('div',{className:'scroll'}, shown.length ? tbl : el('p',{textContent:'No attempts yet.'})));
+
+  // password
+  const np = el('input',{type:'password',placeholder:'New admin password',autocomplete:'new-password'});
+  const pwCard = el('div',{className:'card'}, el('h2',{textContent:'Admin password'}), el('div',{className:'row'}, np,
+    el('button',{className:'alt',textContent:'Change password',onclick:()=>act(async()=>{ await api('set_password',{new:np.value}); PASS = np.value; sessionStorage.setItem('nm_admin',PASS); },'Password changed')})));
+
+  statusEl.replaceChildren(el('button',{className:'alt',textContent:'Sign out',onclick:()=>{ sessionStorage.removeItem('nm_admin'); PASS=''; login(); }}));
+  app.replaceChildren(resCard, codeCard, courseCard, stuCard, pwCard, msg);
+}
+
+PASS ? load() : login();
+</script></body></html>

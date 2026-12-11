@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeuroMatrix CBT</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#f3f8f4;color:#16241a}
+header{position:sticky;top:0;background:#14693a;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+main{max-width:760px;margin:auto;padding:16px}.card{background:#fff;border:1px solid #cfe3d5;border-radius:10px;padding:18px;margin-bottom:14px}
+input,select,button{font:inherit;padding:10px 12px;border-radius:8px;border:1px solid #9bbfa7}input,select{width:100%;margin:4px 0 12px}
+button{background:#14693a;color:#fff;cursor:pointer}button.alt{background:#fff;color:#14693a}button:disabled{opacity:.5}
+label.opt{display:block;border:1px solid #cfe3d5;border-radius:8px;padding:10px;margin:8px 0;cursor:pointer}label.opt.on{background:#dff1e4;border-color:#14693a}
+.nav{display:flex;gap:8px;justify-content:space-between}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px}
+.grid button{padding:6px 0;background:#fff;color:#16241a}.grid button.done{background:#14693a;color:#fff}.grid button.cur{outline:3px solid #e0a800}
+#msg{color:#a11;min-height:1.5em}
+</style></head><body>
+<header><strong>SACEST NeuroMatrix CBT</strong><span id="status"></span></header>
+<main id="app"></main>
+<script>
+const URL_ = 'https://sjamubzqnupcdhpprxvs.supabase.co';
+const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNqYW11YnpxbnVwY2RocHByeHZzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2NDkyNzEsImV4cCI6MjExMjIyNTI3MX0.wYUkDHm_rQv3iDllyVeauiNxZoOhmH6oRMnUnceY3JU';
+const OPTS = {A:'Both A and R are true, and R correctly explains A',B:'Both A and R are true, but R does not explain A',
+  C:'A is true, but R is false',D:'A is false, but R is true',E:'Both A and R are false'};
+const app = document.getElementById('app'), statusEl = document.getElementById('status');
+let S = null, cur = 0, end = 0, tick = null, saving = false, dirty = false, busy = false;
+
+async function rpc(fn, body){
+  const r = await fetch(URL_ + '/rest/v1/rpc/' + fn, {method:'POST',
+    headers:{apikey:KEY, Authorization:'Bearer '+KEY, 'Content-Type':'application/json'}, body:JSON.stringify(body)});
+  const d = await r.json().catch(()=>null);
+  if(!r.ok) throw new Error((d && d.message) || 'Server error ' + r.status);
+  return d;
+}
+const el = (tag, props={}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const store = {
+  get(k){ try{return JSON.parse(localStorage.getItem(k))}catch(e){return null} },
+  set(k,v){ try{localStorage.setItem(k,JSON.stringify(v))}catch(e){} }
+};
+
+function login(){
+  const course = el('select', {}, el('option',{value:'MCB221',textContent:'MCB 221 — General Microbiology'}),
+                                  el('option',{value:'BIO203',textContent:'BIO 203 — General Physiology'}));
+  const matric = el('input',{autocomplete:'off'}), code = el('input',{autocomplete:'off'}), msg = el('div',{id:'msg'});
+  const go = el('button',{textContent:'Start test'});
+  go.onclick = async () => {
+    msg.textContent=''; go.disabled = true;
+    try{
+      const d = await rpc('nm_start', {p_matric:matric.value, p_code:code.value, p_course:course.value});
+      if(d.submitted) return finished(d);
+      S = d; end = Date.now() + d.seconds_left*1000;
+      const local = store.get('nm_'+S.token) || {};
+      dirty = Object.keys(local).length > 0;
+      S.answers = Object.assign({}, S.answers, local);
+      cur = 0; render(); tick = setInterval(clock, 1000); clock(); if(dirty) save();
+    }catch(e){ msg.textContent = e.message; go.disabled = false; }
+  };
+  app.replaceChildren(el('div',{className:'card'},
+    el('p',{textContent:'Each question gives an Assertion (A) and a Reason (R). Choose the one correct option. You have one attempt, and the timer keeps running if you close the page.'}),
+    el('label',{textContent:'Course'}), course, el('label',{textContent:'Matric number'}), matric,
+    el('label',{textContent:'Access code'}), code, go, msg));
+}
+
+function clock(){
+  const s = Math.max(0, Math.round((end - Date.now())/1000));
+  const n = Object.keys(S.answers).length;
+  statusEl.textContent = `${n}/${S.questions.length} answered · ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} left${dirty?' · not yet saved':''}`;
+  if(dirty && s % 10 === 0) save();
+  if(s === 0) submit();
+}
+
+async function save(){
+  if(saving || !S) return; saving = true;
+  const snap = JSON.stringify(S.answers);
+  try{ await rpc('nm_save', {p_token:S.token, p_answers:JSON.parse(snap)}); dirty = JSON.stringify(S.answers) !== snap; }
+  catch(e){ dirty = true; }
+  saving = false;
+}
+
+function render(){
+  const q = S.questions[cur];
+  const card = el('div',{className:'card'},
+    el('small',{textContent:`Question ${cur+1} of ${S.questions.length}`}),
+    el('p',{}, el('b',{textContent:'A: '}), q.a), el('p',{}, el('b',{textContent:'R: '}), q.r));
+  for(const [k,text] of Object.entries(OPTS)){
+    const radio = el('input',{type:'radio',name:'o',checked:S.answers[q.id]===k});
+    radio.style.cssText = 'width:auto;margin:0 8px 0 0';
+    radio.onchange = () => { S.answers[q.id]=k; dirty = true; store.set('nm_'+S.token, S.answers); render(); clock(); save(); };
+    card.append(el('label',{className:'opt'+(S.answers[q.id]===k?' on':'')}, radio, `${k}. ${text}`));
+  }
+  const prev = el('button',{className:'alt',textContent:'Previous',disabled:cur===0,onclick:()=>{cur--;render()}});
+  const next = el('button',{textContent:'Next',disabled:cur===S.questions.length-1,onclick:()=>{cur++;render()}});
+  card.append(el('div',{className:'nav'},prev,next));
+  const grid = el('div',{className:'grid'});
+  S.questions.forEach((x,i)=>grid.append(el('button',{textContent:i+1,
+    className:(S.answers[x.id]?'done':'')+(i===cur?' cur':''),onclick:()=>{cur=i;render();scrollTo(0,0)}})));
+  const sub = el('button',{textContent:'Submit test',onclick:()=>{
+    const left = S.questions.length - Object.keys(S.answers).length;
+    if(confirm(left ? `${left} question(s) unanswered. Submit anyway?` : 'Submit your test?')) submit();
+  }});
+  app.replaceChildren(card, el('div',{className:'card'},grid), sub, el('div',{id:'msg'}));
+}
+
+async function submit(){
+  if(busy || !S) return; busy = true;
+  try{ const d = await rpc('nm_submit', {p_token:S.token, p_answers:S.answers}); clearInterval(tick); finished(d); S = null; }
+  catch(e){
+    const m = document.getElementById('msg');
+    if(m) m.textContent = 'Could not submit: ' + e.message + '. Check your internet; your answers are kept on this device.';
+    setTimeout(()=>{ if(S && Date.now() >= end) submit(); }, 5000);
+  }
+  busy = false;
+}
+
+function finished(d){
+  statusEl.textContent = '';
+  app.replaceChildren(el('div',{className:'card'}, el('h2',{textContent:'Test submitted'}),
+    el('p',{textContent:`${d.name}, your score is ${d.score} out of ${d.total}.`})));
+}
+addEventListener('beforeunload', e => { if(S) e.preventDefault(); });
+login();
+</script></body></html>
