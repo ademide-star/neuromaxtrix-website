@@ -38,12 +38,15 @@ const store = {
 function login(){
   const course = el('select', {}, el('option',{value:'MCB221',textContent:'MCB 221 — General Microbiology'}),
                                   el('option',{value:'BIO203',textContent:'BIO 203 — General Physiology'}));
-  const matric = el('input',{autocomplete:'off'}), code = el('input',{autocomplete:'off'}), msg = el('div',{id:'msg'});
+  const name = el('input',{autocomplete:'name'}), matric = el('input',{autocomplete:'off',placeholder:'EDUC...'}), code = el('input',{autocomplete:'off'}), msg = el('div',{id:'msg'});
   const go = el('button',{textContent:'Start test'});
   go.onclick = async () => {
-    msg.textContent=''; go.disabled = true;
+    msg.textContent='';
+    if(name.value.trim().length < 3) return msg.textContent = 'Enter your full name';
+    if(!/^EDUC/i.test(matric.value.replace(/\s/g,''))) return msg.textContent = 'Matric number must start with EDUC';
+    go.disabled = true;
     try{
-      const d = await rpc('nm_start', {p_matric:matric.value, p_code:code.value, p_course:course.value});
+      const d = await rpc('nm_start', {p_matric:matric.value, p_name:name.value, p_code:code.value, p_course:course.value});
       if(d.submitted) return finished(d);
       S = d; end = Date.now() + d.seconds_left*1000;
       const local = store.get('nm_'+S.token) || {};
@@ -53,8 +56,8 @@ function login(){
     }catch(e){ msg.textContent = e.message; go.disabled = false; }
   };
   app.replaceChildren(el('div',{className:'card'},
-    el('p',{textContent:'Each question gives an Assertion (A) and a Reason (R). Choose the one correct option. You have one attempt, and the timer keeps running if you close the page.'}),
-    el('label',{textContent:'Course'}), course, el('label',{textContent:'Matric number'}), matric,
+    el('p',{textContent:'Each question gives an Assertion (A) and a Reason (R). Choose the one correct option. Enter your name and matric number exactly as you want them recorded. You have one attempt, and the timer keeps running if you close the page.'}),
+    el('label',{textContent:'Course'}), course, el('label',{textContent:'Full name'}), name, el('label',{textContent:'Matric number'}), matric,
     el('label',{textContent:'Access code'}), code, go, msg));
 }
 
